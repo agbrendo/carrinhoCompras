@@ -1,0 +1,21 @@
+<section>
+  <h1>Produtos da Loja</h1>
+
+  <ul class="itens">
+    @for (produto of produtos(); track produto.id) {
+      <li class="itens__card">
+        <img [src]="produto.imagemUrl" />
+
+        <div class="itens__info">
+          <p>
+            {{ produto.nome }}
+            <span>
+              {{ produto.preco }}
+            </span>
+          </p>
+        </div>
+        <button></button>
+      </li>
+    }
+  </ul>
+</section>

@@ -1,0 +1,21 @@
+.itens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  list-style: none;
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+
+    border: solid 1px var(--background-secondary);
+    border-radius: 8px;
+
+    background-color: var(--background-secondary);
+
+    > img {
+      width: 340px;
+      height: 340px;
+    }
+  }
+}

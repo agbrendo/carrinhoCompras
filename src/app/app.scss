@@ -1,0 +1,10 @@
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+
+  > * {
+    flex: 1;
+  }
+}
