@@ -3,19 +3,15 @@
 
   <ul class="itens">
     @for (produto of produtos(); track produto.id) {
-      <li class="itens__card">
-        <img [src]="produto.imagemUrl" />
+    <li class="itens__card">
+      <img [src]="produto.imagemUrl" />
 
-        <div class="itens__info">
-          <p>
-            {{ produto.nome }}
-            <span>
-              {{ produto.preco }}
-            </span>
-          </p>
-        </div>
-        <button></button>
-      </li>
+      <div class="itens__info">
+        <p>{{ produto.nome }}</p>
+        <span> {{ produto.preco | currency:'BRL' : 'R$ ' }} </span>
+      </div>
+      <button (click)="addCarrinho(produto.id)">+</button>
+    </li>
     }
   </ul>
 </section>

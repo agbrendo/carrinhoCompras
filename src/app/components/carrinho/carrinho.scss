@@ -1,0 +1,30 @@
+section {
+  background-color: #ffff;
+  padding: 28px;
+  border-radius: 8px;
+
+  .produtos {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+    background-color: var(--background-primary);
+    margin-top: 16px;
+    border-radius: 8px;
+
+    &__itens {
+      display: flex;
+      align-items: center;
+      padding: 8px;
+      gap: 8px;
+
+      > img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 12px;
+        background-color: #fff;
+      }
+    }
+  }
+}

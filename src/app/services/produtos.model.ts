@@ -5,3 +5,5 @@ export interface IProduto {
   categoria: string;
   imagemUrl: string;
 }
+
+

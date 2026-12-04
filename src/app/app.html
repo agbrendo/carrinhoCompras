@@ -1,4 +1,4 @@
 <main class="container">
-  <app-produtos />
-  <app-carrinho />
+  <app-produtos (enviarProduto)="addProduto($event)" />
+  <app-carrinho [produtos]="carrinho()" />
 </main>

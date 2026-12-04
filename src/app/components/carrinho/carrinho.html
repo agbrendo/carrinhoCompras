@@ -1,1 +1,22 @@
-<p>carrinho works!</p>
+<section>
+  <h1>Seu Carrinho</h1>
+  <span>{{ produtos().length }} itens selecionados</span>
+
+  <ul class="produtos">
+    @for (produto of produtos(); track produto.id) {
+      <li class="produtos__itens">
+        <img [src]="produto.imagemUrl" />
+        <div>
+          <div>
+            <p>{{ produto.nome }}</p>
+            <span>{{ produto.preco | currency: 'BRL' : 'R$ ' }}</span>
+          </div>
+          <div>
+            <div></div>
+            <p>{{ produto.valorTotal }}</p>
+          </div>
+        </div>
+      </li>
+    }
+  </ul>
+</section>
