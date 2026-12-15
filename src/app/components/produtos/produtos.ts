@@ -35,3 +35,5 @@ export class Produtos implements OnInit {
     this.enviarProduto.emit(produto);
   }
 }
+
+

@@ -6,17 +6,29 @@
     @for (produto of produtos(); track produto.id) {
       <li class="produtos__itens">
         <img [src]="produto.imagemUrl" />
-        <div>
+
+        <div class="conteudo">
           <div>
             <p>{{ produto.nome }}</p>
             <span>{{ produto.preco | currency: 'BRL' : 'R$ ' }}</span>
           </div>
-          <div>
-            <div></div>
-            <p>{{ produto.valorTotal }}</p>
+          <div class="quantidade">
+            <div class="quantidade__buttons">
+              <button (click)="removerProduto(produto)">-</button>
+              <p>{{ produto.quantidade }}</p>
+              <button (click)="addProduto(produto)">+</button>
+            </div>
+
+            <p>{{ produto.valorTotal | currency: 'BRL' : 'R$ ' }}</p>
           </div>
         </div>
+        <button (click)="excluirProduto(produto)" class="excluir">X</button>
       </li>
     }
   </ul>
+
+  <div class="total">
+    <h2>Total</h2>
+    <span>{{ valorTotal() | currency: 'BRL' : 'R$ ' }}</span>
+  </div>
 </section>

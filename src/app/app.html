@@ -1,4 +1,9 @@
 <main class="container">
   <app-produtos (enviarProduto)="addProduto($event)" />
-  <app-carrinho [produtos]="carrinho()" />
+  <app-carrinho
+    [produtos]="carrinho()"
+    (adicionarProduto)="addProduto($event)"
+    (removeProduto)="removeProduto($event)"
+    (excluir)="excluirProdutos($event)"
+  />
 </main>
